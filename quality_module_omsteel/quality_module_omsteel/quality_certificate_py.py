@@ -58,7 +58,7 @@ def _item_batches(so_name, item):
     dn_rows = frappe.get_all(
         "Delivery Note Item",
         filters={"against_sales_order": so_name, "item_code": item.item_code},
-        fields=["batch_no", "serial_and_batch_bundle", "qty"],
+        fields=["serial_and_batch_bundle", "qty"],
     )
     for r in dn_rows:
         b += _row_batches(frappe._dict(r))
@@ -69,7 +69,7 @@ def _item_batches(so_name, item):
     si_rows = frappe.get_all(
         "Sales Invoice Item",
         filters={"sales_order": so_name, "item_code": item.item_code},
-        fields=["batch_no", "serial_and_batch_bundle", "qty"],
+        fields=["serial_and_batch_bundle", "qty"],
     )
     for r in si_rows:
         b += _row_batches(frappe._dict(r))
