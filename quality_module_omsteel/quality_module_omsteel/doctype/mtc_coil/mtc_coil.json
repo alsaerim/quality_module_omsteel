@@ -109,6 +109,7 @@
   {
    "fieldname": "size",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Size"
   },
   {
@@ -134,21 +135,25 @@
   {
    "fieldname": "yield_strength",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Y.S. (N/mm2)"
   },
   {
    "fieldname": "tensile_strength",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "T.S. (N/mm2)"
   },
   {
    "fieldname": "elongation",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Elongation (%)"
   },
   {
    "fieldname": "bend_test",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Bend Test"
   },
   {
